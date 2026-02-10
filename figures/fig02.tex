@@ -1,0 +1,44 @@
+\documentclass[]{standalone}
+
+\input{figs_opts.tex}
+
+\begin{document}
+\begin{tikzpicture}[line join=round]
+	
+\tikzset{>={Classical TikZ Rightarrow[scale=1, width=3, length=5, bend]}};
+
+\node (isken) at (0cm,0cm)
+{\includegraphics[scale=0.2725,trim={0.0cm 0.0cm 0.0cm 0.0cm}, clip]
+	{iskenderun.png}};
+	
+
+\draw (0,0) -- (4cm,0cm);
+\draw (0,0) -- (0cm,3.5cm);
+
+\draw[step=1.0cm,black,thin,xshift=0.0cm,yshift=0.0cm]
+(-4cm,-3.5cm) grid (4cm,3.5cm);
+
+\filldraw[fill=black!50!green] (-1.35cm,-2.5cm)
+circle[radius=2.5pt]
+node[anchor=north, fill=white, inner sep=1pt, yshift=-3pt]
+{3115};
+
+\filldraw[fill=blue!75] (-2.5cm,0.8cm)
+circle[radius=2.5pt]
+node[anchor=south east, fill=white, inner sep=1pt, xshift=-1pt, yshift=4pt]
+{3112};
+
+\filldraw[fill=orange] (1.45cm,2.9cm)
+circle[radius=2.5pt]
+node[anchor=south, fill=white, inner sep=1pt, yshift=3pt]
+{3116};
+
+\filldraw[fill=gray] (-2pt,-2pt) (-0.6cm,0.8cm)
+rectangle ++(4pt,4pt)
+node[anchor=north, fill=white, inner sep=1pt, yshift=-5pt, xshift=-1.75pt]
+{Site};
+
+
+
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,121 @@
+\documentclass[]{standalone}
+
+\input{figs_opts.tex}
+
+\begin{document}
+\begin{tikzpicture}[line join=round]
+	
+
+
+\draw [line width=1pt, double distance=0.5cm, color=blue, opacity=0.25, line cap=round]
+(0cm,0cm)  -- ++(0.8cm, 1.5cm);
+
+\draw [line width=1pt, double distance=0.5cm, color=black!25!green, opacity=0.25, line cap=round]
+(1.20cm,1.9cm) .. controls ++(0.25cm,0.25cm) and ++(-2.5cm,-0.5cm) .. (4.65cm, 3.15cm);
+
+
+\tikzset{>={Classical TikZ Rightarrow[scale=1, width=3, length=5, bend]}};
+
+\draw [<->, line width=1pt] (0cm,6cm) --
+node[at start, anchor=north west, scale=0.75, text width=1.1cm, align=center]
+{Seismic Forces} (0cm,0cm) -- 
+node[at end, anchor=north, text width=2.25cm, scale=0.75, align=center, xshift=0cm]
+{Displacements\\Deformations}
+++(6cm,0cm);
+
+
+\draw [line width=1pt, gray] (0cm,0cm) --
+node[at end, anchor=south, scale=0.75, text width=2.5cm, align=center]
+{Linear-Elastic \\ Structure} (2.85cm, 5.225cm);
+
+\draw [gray, dashed] (0cm, 5cm) --
+node[at start, anchor=east, scale=0.75]{$F_\text{E}$}
+node[at end, anchor=west, scale=0.75, text width=2.05cm, align=center, xshift=-0.5cm]
+{Elastic Forces\\(DD-2)}
+++(4cm,0cm);
+
+\draw [dashed] (0cm, 1.25cm) --
+node[at start, anchor=east, scale=0.75]{$\dfrac{F_\text{E}}{R}$}
+node[at end, anchor=west, scale=0.75, text width=2.05cm, align=center, xshift=-0.5cm]
+{Design Forces\\(DD-2)}
+++(5cm,0cm);
+
+
+\draw [dashed] (0cm, 3.15cm) --
+node[anchor=south, scale=0.75, align=center, inner sep=1pt, pos=0.35,
+fill=white, yshift=1pt, fill opacity=0.75, text opacity=1, ]
+{Ultimate Capacity} ++(5cm,0cm);
+
+\draw [dashed] (0cm, 3.0cm) --
+node[at end, anchor=west, scale=0.75, align=center]
+{DD-1} ++(5cm,0cm);
+
+\draw [dashed] (0cm, 2.7cm) --
+node[at start, anchor=east]{}
+node[at end, anchor=west, scale=0.75, align=center]
+{DD-2} ++(5cm,0cm);
+
+\draw [dashed] (0.7cm, 1.25cm) --
+node[at end, anchor=north, scale=0.75, text width=2cm, align=center]
+{Elastic\\Deformations\\(DD2)}
+++(0cm,-1.25cm);
+
+\draw [dashed] (4cm, 3.0cm) --
+node[at end, anchor=north, scale=0.75, text width=2cm, align=center, xshift=0.25cm]
+{Inelastic\\Deformations\\(DD1)}
+++(0cm,-3cm);
+
+\draw [dashed] (2.75cm, 2.65cm) --
+node[at end, anchor=north, scale=0.75, text width=2cm, align=center, xshift=-0.25cm]
+{Inelastic\\Deformations\\(DD2)}
+++(0cm,-2.65cm);
+
+
+
+\draw [line width=1.25pt, ] (0cm,0cm) -- ++(0.69cm, 1.25cm) ..
+controls ++(0.5cm,1cm) and ++(-2.5cm,-0.5cm) ..
+(4.65cm, 3.15cm);
+
+\draw [dashed] (0cm, 1.75cm) --
+node[anchor=south, scale=0.75, align=center, inner sep=1pt, pos=0.55, fill=white, yshift=1pt, ]
+{Yield Limit} ++(5cm,0cm);
+
+\node[star, draw, scale=0.25, star point height=5pt, fill=red ] at (4.65cm, 3.15cm) {};
+
+
+
+\tikzset{>={Classical TikZ Rightarrow[scale=1, width=2.5, length=3.5, bend]}};
+
+\draw [<-] (4.7cm,3.20cm) --
+node[at end, anchor=south, scale=0.75, inner sep=1pt, anchor=west]{Collapse}
+++(0.5cm,0.4cm);
+
+\draw [->] (0.5cm,1.25cm) --
+node[anchor=east, scale=0.75, inner sep=1pt]{$\times D$}
+++(0cm,1.75cm);
+
+
+\draw [<-, blue] 
+(0.85cm,1.cm) .. controls ++(0.25cm,-0.25cm) and ++(-0.25cm,0cm) ..
+node[at end, anchor=west, scale=0.75, blue, fill=white, inner sep=1pt]
+{Linear-Elastic Region} (1.5cm,0.75cm);
+
+
+\begin{scope}[xshift=2.25cm, yshift=1.5cm]
+\draw [<-, black!50!green]
+++(0.85cm,1.cm) .. controls ++(0.25cm,-0.25cm) and ++(-0.25cm,0cm) ..
+node[at end, anchor=west, scale=0.75, black!50!green, fill=white, inner sep=1pt]
+{Nonlinear-Inelastic Region} (1.5cm,0.75cm);
+\end{scope}
+%\filldraw [rounded corners=0.25cm, fill=blue, fill opacity=0.35, rotate=61, color=blue, line width=0.7pt]
+%(-0.25cm,-0.25cm) rectangle ++(2.25cm, 0.5cm);
+
+\draw [<-, black] 
+(3cm,2.795cm) .. controls ++(0.15cm,1.0cm) and ++(-0.35cm,-0.05cm) ..
+node[at end, anchor=west, scale=0.75, black, inner sep=1pt]
+{Ductile Structure} ++(0.85cm,1.4cm);
+
+
+
+\end{tikzpicture}
+\end{document}

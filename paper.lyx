@@ -1,0 +1,2635 @@
+#LyX 2.4 created this file. For more info see https://www.lyx.org/
+\lyxformat 620
+\begin_document
+\begin_header
+\save_transient_properties true
+\origin unavailable
+\textclass llncs
+\begin_preamble
+%\usepackage{adjustbox}
+%\usepackage{caption}
+%\captionsetup[table]{skip=10pt}
+
+
+%\g@addto@macro \normalsize {%
+% \setlength\abovedisplayskip{8pt}%
+% \setlength\belowdisplayskip{8pt}%
+%}
+
+%\setlength{\tabcolsep}{2pt}
+%\def\arraystretch{1.35}
+\end_preamble
+\use_default_options true
+\maintain_unincluded_children no
+\language english
+\language_package default
+\inputencoding utf8
+\fontencoding auto
+\font_roman "times" "default"
+\font_sans "default" "default"
+\font_typewriter "default" "default"
+\font_math "auto" "auto"
+\font_default_family rmdefault
+\use_non_tex_fonts false
+\font_sc false
+\font_roman_osf false
+\font_sans_osf false
+\font_typewriter_osf false
+\font_sf_scale 100 100
+\font_tt_scale 100 100
+\use_microtype false
+\use_dash_ligatures true
+\graphics default
+\default_output_format default
+\output_sync 0
+\bibtex_command default
+\index_command default
+\float_placement class
+\float_alignment class
+\paperfontsize default
+\spacing single
+\use_hyperref false
+\papersize default
+\use_geometry false
+\use_package amsmath 1
+\use_package amssymb 1
+\use_package cancel 1
+\use_package esint 1
+\use_package mathdots 1
+\use_package mathtools 1
+\use_package mhchem 1
+\use_package stackrel 1
+\use_package stmaryrd 1
+\use_package undertilde 1
+\cite_engine basic
+\cite_engine_type default
+\biblio_style IEEEtran
+\use_bibtopic false
+\use_indices false
+\paperorientation portrait
+\suppress_date false
+\justification true
+\use_refstyle 1
+\use_formatted_ref 0
+\use_minted 0
+\use_lineno 0
+\index Index
+\shortcut idx
+\color #008000
+\end_index
+\secnumdepth 3
+\tocdepth 3
+\paragraph_separation indent
+\paragraph_indentation default
+\is_math_indent 0
+\math_numbering_side default
+\quotes_style english
+\dynamic_quotes 0
+\papercolumns 1
+\papersides 1
+\paperpagestyle default
+\tablestyle default
+\tracking_changes false
+\output_changes false
+\change_bars false
+\postpone_fragile_content true
+\html_math_output 0
+\html_css_as_file 0
+\html_be_strict false
+\docbook_table_output 0
+\docbook_mathml_prefix 1
+\end_header
+
+\begin_body
+
+\begin_layout TitleSV
+Evaluation of Turkish Building Seismic Code
+\begin_inset Newline newline
+\end_inset
+
+Based on the Field Surveys after the February 6,
+ 2023
+\begin_inset Newline newline
+\end_inset
+
+Kahramanmaras Earthquakes:
+\begin_inset Newline newline
+\end_inset
+
+An Engineering Perspective
+\end_layout
+
+\begin_layout TitleRunningSV
+Evaluation of 2018 TBSC
+\end_layout
+
+\begin_layout AuthorSV
+Baris Erkus
+\begin_inset Foot
+status open
+
+\begin_layout Plain Layout
+Dr.
+ Erkus is past member of the Civil Engineering Department of ITU.
+ 
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout AuthorRunningSV
+B.
+ Erkus
+\end_layout
+
+\begin_layout InstituteSV
+Istanbul Technical University
+\begin_inset Newline newline
+\end_inset
+
+
+\begin_inset Flex EmailSV
+status open
+
+\begin_layout Plain Layout
+bariserkus@itu.edu.tr
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout AbstractSV
+This is abstract.
+ 
+\begin_inset Flex KeywordsSV
+status open
+
+\begin_layout Plain Layout
+Turkish Building Seismic Code 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+and
+\end_layout
+
+\end_inset
+
+ Kahramanmaras earthquake 
+\begin_inset ERT
+status open
+
+\begin_layout Plain Layout
+
+
+\backslash
+and
+\end_layout
+
+\end_inset
+
+ seismic design
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Introduction
+\end_layout
+
+\begin_layout Standard
+
+\shape italic
+Two
+\shape default
+ major earthquake struck Kahramanmaras,
+ Turkey on 6th of February,
+ 2023.
+ The first earthquake had an epicenter of Pazarcık and had a magnitude of 
+\begin_inset Formula $\text{7.8M}_{\text{w}}$
+\end_inset
+
+,
+ while the second earthquake had an epicenter of Elbistan and had magnitude of 
+\begin_inset Formula $\text{7.8M}_{\text{w}}$
+\end_inset
+
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "AFAD2023Eng"
+literal "false"
+
+\end_inset
+
+.
+ The official number of casualties is 53,537 and 107,213 people are reported to be injured.
+ The earthquakes are considered to be the biggest disaster of Turkish history affecting an area of 120,000
+\begin_inset Formula $\text{km}^{2}$
+\end_inset
+
+ and eleven cities and having a Mercalli scale of XII.
+\end_layout
+
+\begin_layout Standard
+In this paper,
+ recommendations on the Turkish building code are provided based on the four field surveys performed by the author and a group of structural engineers.
+ A review of new Turkish Building Seismic Code (TBSC 2018) 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "TBSC2018Eng"
+literal "false"
+
+\end_inset
+
+ is provided first,
+ including the scope and fundamental principles of the code.
+ Brief information regarding the structural and seismic design practice is also provided.
+ Recommendations are given for:
+\end_layout
+
+\begin_layout Itemize
+seismic hazard,
+\end_layout
+
+\begin_layout Itemize
+geotechnical engineering,
+\end_layout
+
+\begin_layout Itemize
+R-factor based ductile design,
+\end_layout
+
+\begin_layout Itemize
+seismic force resisting systems,
+\end_layout
+
+\begin_layout Itemize
+design for immediate occupancy and nonstructural components,
+\end_layout
+
+\begin_layout Itemize
+reinforced concrete structures,
+\end_layout
+
+\begin_layout Itemize
+steel structures,
+\end_layout
+
+\begin_layout Itemize
+prefabricated reinforced concrete structures,
+\end_layout
+
+\begin_layout Itemize
+industrial facilities,
+\end_layout
+
+\begin_layout Itemize
+seismic retrofit of existing structures,
+\end_layout
+
+\begin_layout Itemize
+miscellaneous topics.
+\end_layout
+
+\begin_layout Standard
+It should be noted that the engineers participated in the field surveys are experienced practicing structural engineers that are currently active in the design of building structures.
+ Recommendations provided in this paper are purely based on their observations and experience,
+ and no scientific research is performed.
+ It is not possible and ethical to arrive certain and definite conclusions on the reasons of damage and/or collapse of a structure without conducting a scientific and forensic investigation on the structural design,
+ soil conditions,
+ construction quality and modifications on the structure.
+ Particularly,
+ horizontal and vertical ground acceleration occurred at the basement of a structure is very critical information rarely acquired accurately.
+ It is possible that a well-designed structure with good construction quality may fail if the seismic ground motion it experiences largely exceeds the seismic design values,
+ which is considered possible for the Kahramanmaras earthquake sequence due to the extreme nature of these events.
+ On the other hand,
+ it is also possible that a poorly-designed and poorly-constructed structure may appear as if it performed well due to the low ground acceleration levels it experiences.
+ Seismic codes should not be updated and modified based on the field observations merely,
+ and intensive scientific research and engineering studies have to be conducted in collaboration with the academic and engineering community at large.
+ Nevertheless,
+ it is considered that perspective from practicing structural engineers is also valuable for both learning lessons from earthquakes and evaluating possible changes to structural and seismic codes.
+\end_layout
+
+\begin_layout Section
+Turkish Seismic Codes and Scope of TBSC 2018
+\end_layout
+
+\begin_layout Standard
+Turkish seismic code was first published in 1940 as direct translation form Italian seismic code.
+ In 1994,
+ first authentic Turkish code was published,
+ and it has been updated since then.
+ 1975 version of the code includes various modern seismic engineering principles,
+ such as ductility,
+ and structures that are designed and built according to this code is considered to be fairly safe against major earthquakes.
+ On the other hand,
+ the extent of its correct application to the buildings between 1975 and 1998 is reported to be quite limited due to poor legal control procedures of the design and construction quality.
+ 1997 version of the code,
+ with modifications added in 1998,
+ is a major revision that reflects many state-of-the-art developments in the field of its time.
+ Further,
+ better and stricter legal design and quality control procedures are reported after 1999,
+ due to the 1999 Kocaeli (Izmit) earthquake.
+ Therefore,
+ while pre-1997/1998 code buildings have major skepticism on their safety,
+ post-1997/1998 code buildings are generally considered to have moderate level of seismic safety against major earthquakes among the Turkish engineering community.
+ It is reasonable to consider that a large portion of the effected building stock of the disaster region belongs to pre-2018 seismic code,
+ therefore,
+ the observations reported in this paper should not directly be associated with the 2018 Turkish code.
+\end_layout
+
+\begin_layout Standard
+The 2018 Turkish Building Seismic Code (TBSC 2018) is a major update to previous Turkish code (TBSC 2007) 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "TBSC2007Eng"
+literal "false"
+
+\end_inset
+
+,
+ where new Turkish seismic map is published,
+ existing chapters are significantly updated,
+ and new chapters and new sections to existing chapters are added.
+\end_layout
+
+\begin_layout Standard
+The new Turkish seismic hazard map was published as part of the National Earthquake Research Program 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "Akkar2014Eng"
+literal "false"
+
+\end_inset
+
+ in 2014.
+ The new map considers the developments in the field since the previous map was published,
+ including seismic source databases,
+ attenuation relationships and etc.
+ Also,
+ the map provides the 5% damped geometric mean pseudo-spectral acceleration at periods 
+\begin_inset Formula $T=0.2\text{sec}$
+\end_inset
+
+ and 
+\begin_inset Formula $T=1.0\text{sec}$
+\end_inset
+
+ similar to older ASCE 7 standard (see e.g.
+ 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ASCE7-05"
+literal "false"
+
+\end_inset
+
+).
+ The new code defines the horizontal and vertical spectra for several probability of exceedance (see Section 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "sec:design-princ"
+
+\end_inset
+
+),
+ that are utilized in the performance-based evaluation and design framework.
+\end_layout
+
+\begin_layout Standard
+The most significant improvement in the new Turkish seismic code is that performance-based design approach is established as the fundamental design philosophy,
+ which may be considered as the main difference compared to the other international seismic codes that mostly uses prescriptive design approaches.
+ For example,
+ ASCE 7 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ASCE7-05"
+literal "false"
+
+\end_inset
+
+ follows prescriptive design methods for new buildings and does not implement performance-based design,
+ even partially,
+ and ASCE 41 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ASCE41-23"
+literal "false"
+
+\end_inset
+
+ is used for performance-based evaluation if required.
+ In Turkish code,
+ prescriptive design methods are defined within the performance-based framework.
+ Performance levels are defined for various types of structures and design categories,
+ and even the design of a typical building is performed within this framework.
+\end_layout
+
+\begin_layout Standard
+The new Turkish code has several new chapters and sections introduced.
+ Seismic hazard has a new dedicated chapter (Chapter 2).
+ Fundamental classification and requirements (e.g.
+ performance goals,
+ importance factors,
+ design categories) are introduced as a new chapter (Chapter 3).
+ The design and evaluation is separated into two fundamental approaches:
+ Strength-based design and deformation-based evaluation and design.
+ Strength-based design section constitutes conventional prescriptive design requirements (Chapter 4).
+ Design and evaluation of structures based on deformation is a new section used for nonlinear analysis,
+ performance evaluation and performance-based design (Chapter 5).
+ There are also new chapters for nonstructural components (Chapter 6),
+ prefabricated reinforced-concrete structures (Chapter 8),
+ cold-formed steel structures (Chapter 10),
+ wooden structures (Chapter 12),
+ tall buildings (chapter 13) and base-isolated buildings (Chapter 14).
+ Also,
+ detailed methods are introduced for nonlinear site-response analysis and soil-pile-structure-interaction analysis in soil and foundation section (Chapter 16).
+\end_layout
+
+\begin_layout Standard
+The new code also updated existing sections significantly.
+ Design principles,
+ methods and requirements are improved.
+ Reinforced concrete section has new parts including diaphragm design.
+ Steel section is improved.
+ Seismic retrofit of existing structures is updated.
+ Also,
+ requirements for soil evaluation and foundation design are extended.
+ The new code also introduced the concept of 
+\begin_inset Quotes eld
+\end_inset
+
+design reviewer
+\begin_inset Quotes erd
+\end_inset
+
+ for peer-review of special structures,
+ such as tall buildings and base-isolated buildings,
+ and projects that require specialized work or advanced analysis,
+ such as site-specific seismic hazard,
+ nonlinear site-response analysis,
+ soil-pile-structure-interaction analysis,
+ and multi-mode pushover and nonlinear time-history analysis.
+\end_layout
+
+\begin_layout Section
+Seismic Design Principles of TBSC 2018 
+\begin_inset CommandInset label
+LatexCommand label
+name "sec:design-princ"
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Turkish seismic code introduces performance-based framework as the basis of the design and evaluation.
+ As part of this framework four levels of seismic ground motion are defined:
+ DD-1,
+ DD-2,
+ DD-3,
+ and DD-4 (see Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:ground-motion"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+).
+ DD-1 level is similar to maximum considered earthquake (MCE),
+ DD-2 is similar to design basis earthquake (DBE) or design earthquake (DE),
+ and DD-4 is similar to service level earthquake (SLE).
+ It should be noted that American codes use maximum-rotated spectra adjusted for targeted risk,
+ while Turkish code uses conventional geometric uniform hazard spectra.
+ Also,
+ DBE can be taken as two-thirds of MCE in American codes.
+ In addition,
+ four levels of structural performance are introduced:
+ KK,
+ SH,
+ KH,
+ and 
+\lang turkish
+GÖ
+\lang english
+ (see Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:perf-levels"
+
+\end_inset
+
+).
+ Performance levels are similar to FEMA 356 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "FEMA356"
+literal "false"
+
+\end_inset
+
+ levels,
+ however damage criteria associated with these levels (e.g.
+ plastic rotation or strain) are different in both FEMA and newer standards (eg.
+ ASCE 41-23 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "ASCE41-23"
+literal "false"
+
+\end_inset
+
+).
+ Further,
+ Turkish code do not have performance levels and criteria for nonstructural components in oppose to American standards.
+\end_layout
+
+\begin_layout Standard
+\begin_inset Preview
+
+\begin_layout Standard
+\begin_inset ERT
+status collapsed
+
+\begin_layout Plain Layout
+
+
+\backslash
+def
+\backslash
+arraystretch{1.35}
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:ground-motion"
+
+\end_inset
+
+Seismic ground motion (hazard) levels of TBSC 2018
+\end_layout
+
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="1cm">
+<column alignment="center" valignment="middle" width="3.75cm">
+<column alignment="center" valignment="middle" width="2.25cm">
+<column alignment="center" valignment="middle" width="3.75cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Level
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Probability of Exceedance
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Return Period
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Notes
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2% in 50 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+2475 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Very Rare Earthquake
+\begin_inset Newline newline
+\end_inset
+
+Maximum Earthquake
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+10% in 50 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+475 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Rare Earthquake
+\begin_inset Newline newline
+\end_inset
+
+ Design Earthquake
+\begin_inset Newline newline
+\end_inset
+
+High Intensity Earthquake
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+50% in 50 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+72 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Occasional Earthquake
+\begin_inset Newline newline
+\end_inset
+
+Moderate Intensity
+\begin_inset Newline newline
+\end_inset
+
+Earthquake
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-4
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+50% in 30 years
+\begin_inset Newline newline
+\end_inset
+
+(or 68% in 50 years)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+43 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Service Earthquake
+\begin_inset Newline newline
+\end_inset
+
+Frequent Earthquake
+\begin_inset Newline newline
+\end_inset
+
+Low Intensity Earthquake
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:perf-levels"
+
+\end_inset
+
+Performance levels of TBSC 2018 
+\end_layout
+
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="0.75cm">
+<column alignment="center" valignment="middle" width="3.75cm">
+<column alignment="center" valignment="middle" width="3.75cm">
+<column alignment="center" valignment="middle" width="2.25cm">
+<row>
+<cell multicolumn="1" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Performance Level
+\end_layout
+
+\end_inset
+</cell>
+<cell multicolumn="2" alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Structural Damage
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Similar To
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+KK
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Uninterrupted Operation
+\begin_inset Newline newline
+\end_inset
+
+(
+\shape italic
+\lang turkish
+Tur.
+ Kesintisiz Kullanım
+\shape default
+\lang english
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+No or Negligible
+\begin_inset Newline newline
+\end_inset
+
+ Structural Damage
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Operational
+\begin_inset Newline newline
+\end_inset
+
+Level (OL)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+SH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Limited Damage
+\begin_inset Newline newline
+\end_inset
+
+(
+\shape italic
+\lang turkish
+Tur.
+ Sınırlı Hasar
+\shape default
+\lang english
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Light Structural Damage
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Immediate
+\begin_inset Newline newline
+\end_inset
+
+ Occupancy (IO)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+KH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Damage Control
+\begin_inset Newline newline
+\end_inset
+
+(
+\shape italic
+\lang turkish
+Tur.
+ Kontrollü Hasar
+\shape default
+\lang english
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Repairable/Moderate
+\begin_inset Newline newline
+\end_inset
+
+Structural Damage
+\begin_inset Newline newline
+\end_inset
+
+Aiming Life Safety
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Life Safety (LS)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+GÖ
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Collapse Prevention
+\begin_inset Newline newline
+\end_inset
+
+(
+\shape italic
+\lang turkish
+Tur.
+ Göçmenin Önlenmesi
+\shape default
+\lang english
+)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Heavy Structural Damage
+\begin_inset Newline newline
+\end_inset
+
+Partial or Total Collapse
+\begin_inset Newline newline
+\end_inset
+
+ is Prevented
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Collapse
+\begin_inset Newline newline
+\end_inset
+
+ Prevention (CP)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+The code defines the design basis in terms of various parameters.
+ First,
+ the code defines building use (or occupancy) category (BKS) and importance factors based on the BKS,
+ seismic design category (DTS) based on the DD-2 short period spectral acceleration (
+\begin_inset Formula $S_{\text{DS}}$
+\end_inset
+
+),
+ and building height category (BYS) based on the DTS.
+ Major building types are also defined as new buildings,
+ existing buildings,
+ tall buildings and base-isolated buildings.
+ As mentioned earlier,
+ two analysis and design approach are detailed in the code in two separate sections:
+ strength-based design (DGT),
+ which is conventional prescriptive design approach that mostly uses linear static and dynamic analysis methods and deformation-based evaluation and design (
+\lang turkish
+ŞGDT
+\lang english
+),
+ which is performance evaluation based on nonlinear static pushover or time-history analysis.
+ And finally,
+ seismic design basis is defined for different DTS,
+ BKS and building type in terms of single or multiple seismic hazard levels,
+ and performance objectives and design approaches associated with those hazard levels (Tables 3.4 and 3.5 of the TBSC 2018).
+ An example is given for a typical medium height building structure with residency type occupancy in Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:convbuildings"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ This type of building constitutes major part of the building stock of Turkey,
+ and most of the buildings investigated during the field surveys are of this type.
+ Also given in the same figure is the design basis for a similar building with critical occupancy.
+ 
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:design-basis"
+
+\end_inset
+
+Design basis for typical new low-to-medium rise buildings
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="middle" width="1cm">
+<column alignment="center" valignment="middle" width="2cm">
+<column alignment="center" valignment="middle" width="2cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Eq.
+\begin_inset Newline newline
+\end_inset
+
+Level
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Performance
+\begin_inset Newline newline
+\end_inset
+
+Objective
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Design
+\begin_inset Newline newline
+\end_inset
+
+ Approach
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+–
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+–
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+KH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DGT
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+–
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+–
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:convbuildings"
+
+\end_inset
+
+DTS = 1,
+ 1a,
+ 2,
+ 2a,
+ 3,
+ 3a,
+ 4,
+ 4a
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+ 
+\begin_inset space \quad{}
+\end_inset
+
+
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Tabular
+<lyxtabular version="3" rows="4" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="middle" width="1cm">
+<column alignment="center" valignment="middle" width="2cm">
+<column alignment="center" valignment="middle" width="2.75cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Eq.
+\begin_inset Newline newline
+\end_inset
+
+Level
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Performance
+\begin_inset Newline newline
+\end_inset
+
+Objective
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Evaluation/Design
+\begin_inset Newline newline
+\end_inset
+
+ Approach
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-3
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+SH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+ŞGDT (E)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-2
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+KH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DGT (D)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-1
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+KH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+ŞGDT (E)
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:important"
+
+\end_inset
+
+DTS = 1a and 2a.
+ E:
+ Evaluation,
+ D:
+ Design
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Design of a typical building that fells into the category of Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:convbuildings"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ states 
+\begin_inset Quotes eld
+\end_inset
+
+DGT
+\begin_inset Quotes erd
+\end_inset
+
+ as the design procedure and 
+\begin_inset Quotes eld
+\end_inset
+
+KH
+\begin_inset Quotes erd
+\end_inset
+
+ as the performance objective for DD-2 level seismic hazard (TBSC 2018,
+ Table 3.4 (a)).
+ The design is performed using conventional prescriptive design methods and linear analysis per Section 4 using design earthquake spectrum.
+ The performance objective KH,
+ on the other hand,
+ does not mean that the structural engineer has to perform additional tasks (e.g.
+ performance evaluation using nonlinear analysis or ŞGDT) to show that the design achieves this objective.
+ It is simply a statement that KH–level performance is achieved under DD-2 level earthquake if all the required analysis,
+ proportioning,
+ design and detailing tasks are performed correctly.
+\end_layout
+
+\begin_layout Standard
+The design basis for typical structures given in Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:convbuildings"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ does not provide requirements for DD-1,
+ DD-3,
+ and DD-4 level earthquakes in oppose to the design basis for critical structures given in Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:important"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+.
+ Similar to implied KH performance at DD-2 level,
+ other performance objectives are also implied at different levels of seismic hazard although these are not clearly stated in TBSC 2018.
+ TBSC 2007,
+ on the other hand,
+ states the fundamental principles of conventional design of typical occupancy buildings as follows,
+ which is reasonable to assume that they also apply to TBSC 2018:
+\end_layout
+
+\begin_layout Itemize
+No structural and no nonstructural damage at low intensity earthquakes
+\end_layout
+
+\begin_layout Itemize
+Limited and repairable damage at moderate intensity earthquakes
+\end_layout
+
+\begin_layout Itemize
+Control of permanent structural damage to achieve life safety at high intensity earthquakes
+\end_layout
+
+\begin_layout Standard
+Seismic hazard levels associated with these principles matches with the TBSC 2018 hazard levels,
+ DD-4,
+ DD-3,
+ and DD-2,
+ respectively.
+ Deducting the performance level for DD-1 level seismic event as GÖ,
+ the following are the implied performance levels when typical presciptive design is conducted on a typical occupancy building structure at DD-2 level seismic hazard per Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:convbuildings"
+plural "false"
+caps "false"
+noprefix "false"
+nolink "false"
+
+\end_inset
+
+ (TBSC 2018,
+ Table 3.4 (a)).
+ 
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:implied-perf"
+
+\end_inset
+
+Implied performance levels for typical new low-to-medium rise buildings
+\end_layout
+
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="3">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="middle" width="3.5cm">
+<column alignment="center" valignment="middle" width="3cm">
+<column alignment="center" valignment="middle" width="2cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Earthquake Level
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Implied Performance
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Similar To
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-4 (50% / 30 years)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+KK
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+OL at SLE
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-3 (50% / 50 years)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+SH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+IO at Occ.
+ Eq.
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-2 (10% / 50 years)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+KH
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+LS at DBE
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+DD-1 (2% / 50 years)
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\lang turkish
+GÖ
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+CP at MCE
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Conventional analysis and design procedures in Turkish codes have been similar to American seismic codes,
+ 
+\shape italic
+i.e.
+
+\shape default
+ seismic design forces are determined by reducing elastic seismic forces with so-called response modification factor (or lateral structural system behavior coefficient),
+ which is generally shown by 
+\begin_inset Formula $R$
+\end_inset
+
+ (in earlier version of seismic codes 
+\begin_inset Formula $K$
+\end_inset
+
+ is used for a similar factor).
+ The factor 
+\begin_inset Formula $R$
+\end_inset
+
+ represents the level of ductility capacity of the lateral seismic force resisting system.
+ Therefore,
+ ductile details are required to be used if seismic forces are reduced by 
+\begin_inset Formula $R$
+\end_inset
+
+–factor.
+ Overstrength factor,
+ 
+\begin_inset Formula $D$
+\end_inset
+
+ is used for the design of brittle behavior of structural elements or elements that are intentionally designed to remain to remain elastic.
+ In overall,
+ the design is performed for the linear-elastic domain of the nonlinear behavior of the structure as shown by the blue region of Figure 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:nonlin-behav"
+
+\end_inset
+
+.
+ Although it is not verified explicitly by nonlinear analysis,
+ the structure is assumed to exhibit the nonlinear behavior as shown by the green region of Figure 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "fig:nonlin-behav"
+
+\end_inset
+
+,
+ where ultimate capacity of the structure is assumed to be larger than the demands at DD-1 level seismic event,
+ 
+\shape italic
+i.e.
+
+\shape default
+ collapse prevention is achieved at DD-1.
+ 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename figures/fig01.pdf
+	lyxscale 75
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:nonlin-behav"
+
+\end_inset
+
+Schematic behavior of a typical ductile structure under seismic loads
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Section
+Seismic Design Practice in Turkey
+\end_layout
+
+\begin_layout Standard
+Turkish seismic code is considered to reflect modern seismic design principles,
+ particularly starting from the 1997 version.
+ Despite the overall completeness and quality of the seismic code,
+ Kahramanmaras earthquakes sequence has been an extremely devastating catastrophe in terms of both human casualties and economic losses.
+ As such,
+ it has become more evident that successful seismic and structural codes are essential but not sufficient for earthquake-resilient cities and societies,
+ and that there are many factors that may overshadow the positive influence of the codes.
+ While seismic design practice in Turkey is such an important topic that deserves completely separate research and investigation,
+ it is briefly mentioned in this paper to emphasize that improvement of the seismic codes solely will not change devastating effects of a high-intensity earthquake in the country,
+ unless other major underlying issues are meticulously addressed and solved.
+ The topics that are mentioned in this section are mostly deficiencies of Turkish practice and legal system,
+ and they are considered to provide clues for the devastating effects of the earthquakes in Turkey particularly to international researchers.
+\end_layout
+
+\begin_layout Standard
+An important issue in seismic design practice in Turkey is the lack of evaluation,
+ licensing and liability of the engineers that design buildings in both low and high seismic regions.
+ Until May of 2023,
+ which is three months after the Kahramanmaras earthquakes,
+ an engineer with a Bachelor of Science (B.S.) degree in civil engineering had the authority to legally prepare and sign any structural engineering project and drawings in Turkey.
+ For example,
+ it was possible and allowed for a fresh graduate of a four year undergraduate civil engineering program to prepare and sign structural engineering calculations and drawings of a 200 m tall building structure in Turkey.
+ One may question the engineering knowledge and experience of a fresh graduate for such a complicated task,
+ yet it is unfortunately possible in Turkey to prepare structural calculations and drawings of any building structure using 
+\shape italic
+automated design programs
+\shape default
+,
+ which is explained further in the following paragraphs.
+ After the Kahramanmaras earthquakes,
+ Ministry of Environment,
+ Urbanization and Climate Change limited the type of buildings,
+ of which a fresh graduate can prepare the structural project and drawings,
+ to five storeys above the ground level 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "MEUCC2023Eng"
+literal "false"
+
+\end_inset
+
+.
+ Other requirements are also established as shown in Table 
+\begin_inset CommandInset ref
+LatexCommand ref
+reference "tab:eng-requir"
+
+\end_inset
+
+,
+ yet news has been reported that certain engineering organizations are taking these requirements to the court to cancel them.
+ Nevertheless,
+ there is still no licensing and liability system for structural design in Turkey.
+ 
+\begin_inset Float table
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "tab:eng-requir"
+
+\end_inset
+
+Requirements on the experience of engineers for structural design 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "MEUCC2023Eng"
+literal "false"
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\begin_inset Tabular
+<lyxtabular version="3" rows="5" columns="4">
+<features tabularvalignment="middle">
+<column alignment="center" valignment="top" width="3cm">
+<column alignment="center" valignment="top" width="2cm">
+<column alignment="center" valignment="top" width="2.5cm">
+<column alignment="center" valignment="top" width="2.5cm">
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+No.
+ of Storeys above the Ground Level
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Experience
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Construction
+\begin_inset Newline newline
+\end_inset
+
+Area
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+
+\series bold
+Number of
+\begin_inset Newline newline
+\end_inset
+
+Projects
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+1 – 5 storeys
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+None
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+None
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+None
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+6 – 8 storeys
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 3 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 10 000 
+\begin_inset Formula $\text{m}^{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 4 projects
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+9 – 16 storeys
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 5 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 15 000 
+\begin_inset Formula $\text{m}^{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 6 projects
+\end_layout
+
+\end_inset
+</cell>
+</row>
+<row>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Above 16 storeys
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 7 years
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 20 000 
+\begin_inset Formula $\text{m}^{2}$
+\end_inset
+
+
+\end_layout
+
+\end_inset
+</cell>
+<cell alignment="center" valignment="top" topline="true" bottomline="true" leftline="true" rightline="true" usebox="none">
+\begin_inset Text
+
+\begin_layout Plain Layout
+Min.
+ 8 projects
+\end_layout
+
+\end_inset
+</cell>
+</row>
+</lyxtabular>
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+Another major issue in seismic design of buildings in Turkey is regarding the software used in practice.
+ There are three commercial Turkish structural analysis and design software programs that are frequently used by engineers in Turkey.
+ These are software packages that have analysis engines,
+ design modules and drawing modules.
+ Therefore,
+ for a given architectural layout of a typical multi-storey reinforced concrete building,
+ these programs can perform structural analysis,
+ proportioning and design of structural elements based on the analysis results,
+ prepare structural calculation reports,
+ and prepare full structural drawings.
+ These are,
+ therefore,
+ called 
+\shape italic
+automated design programs
+\shape default
+ (ADPs) in this paper.
+ Two of the ADPs in Turkey are known to use finite-element method,
+ while the last one uses stiffness method.
+ All ADPs in Turkey perform mainly linear structural analysis,
+ and,
+ they have been reported using OpenSees 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "OpenSees"
+literal "false"
+
+\end_inset
+
+ for nonlinear analysis by using some sort of exporter,
+ yet no information is provided by the developers on how the nonlinear modeling is performed.
+ Engineers that use ADPs reported to the author that these programs are so automated and fast that an engineer can prepare the structural calculations and drawings of a ten storey reinforced concrete residential building around one or or two weeks.
+ In fact,
+ some engineers are reported to prepare structural calculations and drawing in the order of one hundred.
+ A recent news in Turkish media mentions about an engineer who has prepared the structural project of 1481 new buildings,
+ where an ADP is probably used for all these buildings 
+\begin_inset CommandInset citation
+LatexCommand cite
+key "OdaTV2025"
+literal "false"
+
+\end_inset
+
+.
+ The engineer has incorrectly designed 200 buildings that are built in the city of Corum,
+ and these are considered unsafe for seismic loads.
+ ADPs are simple analysis and design tools that purely does analysis and perform code checks.
+ Therefore,
+ they do not have the capability of practicing fundamental earthquake-resistant principles,
+ structural system selection and etc.
+ It is possible that a seismically very poor design,
+ that will be normally not accepted by an experienced structural engineer,
+ can be prepared by ADPs and approved by local authority.
+ For example,
+ a structure can have significant torsional irregularity,
+ which is allowed by Turkish seismic code if response spectrum analysis is performed in oppose to other international codes,
+ and an ADP can prepare code-compliant calculations and drawing for this structure.
+ The current usual practice for most of the reinforced concrete residential buildings is that the architect mostly determines that floor layout of the building including the structural system configuration (i.e.
+ layout of the columns,
+ beams and shear walls).
+ Then,
+ the structural engineer prepares the structural calculations and drawings using an ADP and makes necessary changes if requested by architect or by engineer of other disciplines.
+ It is highly possible that An ADP can prepare the structural calculations and drawings of any floor layout with all calculations checks are performed perfectly as long as the calculations satisfy the Turkish seismic and structural codes,
+ even if fundamental earthquake resistant design principles are not followed.
+\end_layout
+
+\begin_layout Standard
+Use of ADPs for structural design in Turkey has resulted engineering practices that are significantly different than the practices in countries like United States,
+ Japan,
+ United Kingdom and countries in European Union.
+ In these countries,
+ structural design process starts with evaluation of possible structural systems with the architect,
+ which does not involve intense use of structural analysis software,
+ except for the projects with sophisticated architectural form,
+ where preliminary use of analysis software is helpful to evaluate structural systems options.
+ After selection of the structural system,
+ the structural engineer gradually performs the structural design in coordination with the architect and with the other engineering disciplines,
+ such as mechanical,
+ electrical and plumbing.
+ In United States,
+ for example,
+ gradual design is defined by the architectural design stages knows as concept design,
+ schematic design (SD),
+ design development (DD) and construction documentation (CD).
+ Various structural engineering software tools are used in almost all of these stages.
+ These may be structural analysis software used for the the analysis of the overall structure,
+ which may also provide modules for designing of structural members (e.g.
+ reinforced concrete or steel columns,
+ beams,
+ shear walls etc.) based on the analysis results.
+ There are also separate software tools for the design of structural members and joints (e.g.
+ steel column-beam joints,
+ steel plates,
+ anchorages,
+ retaining walls).
+ Engineers also utilize spreadsheets or mathematical calculation software frequently for the design and detailing of structural members,
+ where they can prepare their own calculations.
+ Some of the structural analysis packages provide drawing tools,
+ but drawings generated by structural analysis programs are either not used at all,
+ or used merely as a tools and not directly included in the drawing sets.
+ Drawings are generated by BIM or CAD operators under the directives and control of the structural engineer.
+ In overall,
+ the whole analysis,
+ design,
+ detailing and drawing process is performed by or under the fully control of the structural engineer,
+ and analysis and design software are used as tools only.
+ There is no one software package that performs automatically all analysis and design tasks described above.
+ This is natural consequence of the strict legal liability of the structural engineer,
+ where evaluation and licensing provides legal basis that states that a civil engineer has the capability,
+ technical knowledge and experience for the structural analysis and design of a building.
+\end_layout
+
+\begin_layout Standard
+In Turkey,
+ evolution of ADPs coupled with lack of licensing and liability had a deep and significantly negative impact on the structural engineering practice.
+ Since these programs can perform structural analysis,
+ prepare calculations and complete drawings with little or no knowledge of structural engineering and with minor effort,
+ many engineers,
+ including fresh graduates,
+ have chosen this path of career.
+ They are also preferred by contractors as they can optimize the structural materials and costs significantly.
+ In addition,
+ local authorities that are in charge of reviewing and approving the structural calculations of buildings are requesting structural design reports prepared by ADPs,
+ and they do not accept calculations prepared by experienced structural engineers that use conventional methods.
+ One reason for this situation is that municipalities are the legal authorities that approve the structural drawings.
+ Municipalities cannot hire experienced structural engineers due to budget issues,
+ and inexperienced civil engineers –in some cases even fresh graduates– review and approve the structural calculations and drawings.
+ Since these engineers do not have the necessary technical background and experience in seismic design of structures,
+ and they do not have the capability on reviewing conventional structural calculations,
+ they accept only APD outputs,
+ which provide the calculation checks in the tabular format with 
+\begin_inset Quotes eld
+\end_inset
+
+OK
+\begin_inset Quotes erd
+\end_inset
+
+ and 
+\begin_inset Quotes eld
+\end_inset
+
+NG
+\begin_inset Quotes erd
+\end_inset
+
+ type of results.
+ Some academicians support the use of ADPs arguing that due to inadequate structural and seismic engineering education in Turkish universities,
+ ADPs enforce some type of minimum level of quality to the structural engineering projects.
+ Turkish Chamber of Civil Engineers also require the use of ADPs in instances,
+ where they review structural design calculations for approval.
+ Structural engineering aspects of legal cases regarding the casualties due to Kahramanmaras earthquakes are assigned to civil engineering department of the universities in Turkey,
+ and academicians investigating these cases use ADPs for seismic evaluation of the collapsed structures.
+ Since ADPs are cheap and they can prepare structural calculations and drawings for any type of floor layout as long as code checks are satisfied,
+ some architectural companies purchase an ADP and can prepare structural calculations and drawing in house to speed up the legal approval procedures.
+ Some of the engineers consider that almost 99% of the reinforced concrete residential buildings designed in the past two decades in the southern region of Turkey that experienced the highest casualties are designed by ADPs.
+ They also consider that this ratio is around 95% in Istanbul region.
+ While some experienced engineers still reflects their knowledge to the design,
+ they use ADPs as merely an analysis and design tool to able compete in the market.
+ There are so many other examples that shows how APDs shaped negatively the structural and seismic engineering practice in Turkey.
+ However,
+ these issues are expected to be fixed by the lawmakers and engineer community in the short period as they require mostly time-consuming and complicated changes in the legal system.
+\end_layout
+
+\begin_layout Standard
+One other design practice that adversely effects the seismic performance of typical reinforced concrete residential buildings in Turkey is how the architectural and structural/seismic design is contracted to architects and engineers.
+ In Turkey,
+ land owners directly contact to constructors and make agreement with them for constructing new residential buildings.
+ According to most of these agreements,
+ constructors are responsible for the construction cost of the building in exchange of apartment units.
+ They are also responsible for fulfilling all the necessary legal procedures and getting permits for the new building including preparation of all the project documents as part of the permit process.
+ Therefore,
+ structural engineer of the building is generally a subcontractor to the constructor and is rarely selected by the land owners as an independent consultant.
+ This creates a conflict of interest between the constructor and designer.
+ Constructor would like to reduce the cost of the construction while satisfying the requests of the land owners.
+ ADPs come into the play in this picture as well,
+ as they provide highly optimized designs that barely satisfy the seismic codes.
+ Land owners generally request from the constructor that their buildings satisfy the seismic codes,
+ yet rarely have additional requests on the structural and seismic design,
+ such as design by experienced engineers,
+ as part of the aggreement.
+ This process of the construction of new buildings results structural designs that satisfy the seismic codes on the paper,
+ but they may have major structural and seismic deficiencies.
+ 
+\end_layout
+
+\begin_layout Standard
+As a conclusion,
+ the large extent of the disaster due to Kahramanmaras earthquake has to be evaluated in the light of current Turkish structural engineer practice that has major flaws.
+ It can be easily argued that direct and swift impact of improvements in the Turkish building codes to the seismic resilience of the Turkish cities is not possible due to these inherent and governing flaws.
+ Many other steps in the legal system and engineering practice have to be taken along with the development of the seismic codes to achieve earthquake-resistant buildings in Turkey.
+\end_layout
+
+\begin_layout Section
+Seismic Hazard
+\end_layout
+
+\begin_layout Standard
+Field surveys that are conducted after the Kahramanmaras earthquakes raised several questions regarding the seismic hazard used in Turkish codes.
+ B 3.80 km,
+ A 2.65 km,
+ C 4.70 km 
+\begin_inset Float figure
+placement document
+alignment document
+wide false
+sideways false
+status open
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename figures/fig02.pdf
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Plain Layout
+\align center
+\begin_inset Graphics
+	filename figures/sa_hor_0.pdf
+	lyxscale 35
+	width 49text%
+
+\end_inset
+
+
+\begin_inset space \hspace{}
+\length 1text%
+\end_inset
+
+
+\begin_inset Graphics
+	filename figures/sa_ver_0.pdf
+	lyxscale 35
+	width 49text%
+
+\end_inset
+
+
+\begin_inset Caption Standard
+
+\begin_layout Plain Layout
+\begin_inset CommandInset label
+LatexCommand label
+name "fig:nonlin-behav-1"
+
+\end_inset
+
+Schematic behavior of a typical ductile structure under seismic loads
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\end_inset
+
+
+\end_layout
+
+\begin_layout Standard
+\begin_inset CommandInset bibtex
+LatexCommand bibtex
+btprint "btPrintCited"
+bibfiles "D:/bib-dict/codes,D:/bib-dict/general,D:/bib-dict/nonlin"
+options "splncs04"
+encoding "default"
+
+\end_inset
+
+
+\end_layout
+
+\end_body
+\end_document
